@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Asish Kumar Samal | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+
+<body>
+
+<!-- ================= BACKGROUND ================= -->
+<div class="background-animation">
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+    <div class="gradient-orb orb-3"></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="nav" id="navbar">
+    <div class="nav-container">
+        <span class="nav-logo">Portfolio</span>
+        <ul class="nav-menu">
+            <li><a href="#hero" class="nav-link">Home</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="hero">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+            <h1 class="hero-title">
+                <span class="title-line">Asish Kumar</span>
+                <span class="title-line">Samal</span>
+            </h1>
+            <p class="hero-subtitle">
+                Aspiring Data Scientist | Machine Learning | Spring Boot
+            </p>
+        </div>
+
+        <div class="hero-visual">
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="window-title">portfolio.java</span>
+                </div>
+                <div class="window-content">
+<pre><code>
+public class AsishKumarSamal {
+
+    String passion = "Data Science";
+    String mission = "ML Innovation";
+
+    void solve() {
+        while(learning) {
+            buildModels();
+            deployAI();
+            hackathonsWin();
+        }
+    }
+}
+</code></pre>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="skills" id="skills">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+            <!-- Loaded dynamically from /api/skills -->
+        </div>
+    </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="projects" id="projects">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+            <!-- Loaded dynamically from /api/projects -->
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-methods">
+            <a href="mailto:samalasish7078@gmail.com" class="contact-method">
+                📧 samalasish7078@gmail.com
+            </a>
+
+            <a href="https://github.com/asishsamal" target="_blank" class="contact-method">
+                💻 github.com/asishsamal
+            </a>
+
+            <a href="https://www.linkedin.com/in/asish-kumar-samal" target="_blank" class="contact-method">
+                💼 LinkedIn Profile
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+    <div class="container footer-content">
+        <p>&copy; 2026 Asish Kumar Samal</p>
+    </div>
+</footer>
+
+<!-- JS -->
+<script th:src="@{/js/app.js}"></script>
+
+</body>
+</html>
